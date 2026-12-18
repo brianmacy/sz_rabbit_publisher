@@ -16,6 +16,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+- Lock-only bumps: `serde_json` 1.0.157 (RUSTSEC-2026-0649, -0650, -0659) and `url` 2.5.9 (RUSTSEC-2026-0592).
+  `cargo vet` trusts Manishearth for `form_urlencoded`, as already for `url`.
 - Lock-only bumps for the advisories that failed the scheduled Security Audit:
   rustls 0.23.46 (RUSTSEC-2026-0346/-0347/-0348/-0349), rustls-webpki 0.103.16
   (RUSTSEC-2026-0382), webpki-root-certs 1.0.10 (RUSTSEC-2026-0383), tokio
